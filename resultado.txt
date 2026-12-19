@@ -1,0 +1,5 @@
+Eventos: 25 | falhas: 24 | alertas: 4
+SMB | conta smb-conta-a | 5 falhas | 2026-01-01T10:00:00Z a 2026-01-01T10:01:30Z
+FTP | conta ftp-conta-a | 5 falhas | 2026-01-01T10:00:10Z a 2026-01-01T10:01:45Z
+Web | conta web-conta-a | 5 falhas | 2026-01-01T10:00:15Z a 2026-01-01T10:02:10Z
+SMB | origem 192.0.2.30 | 4 contas, 4 falhas | 2026-01-01T10:00:05Z a 2026-01-01T10:01:18Z
